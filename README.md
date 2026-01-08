@@ -1,0 +1,2 @@
+# JavaScript-Crunch
+IM TRYING TO TO SEE HOW MUCH JS I CAN LEAN IN 2 WEEks
